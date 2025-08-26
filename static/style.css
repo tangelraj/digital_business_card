@@ -1,0 +1,9 @@
+/* center card and size avatar */
+.card { border-radius: 250px; }
+.avatar { width: 120px; height: 120px; object-fit: cover; }
+
+
+/* small responsive tweaks */
+@media (max-width: 576px) {
+.avatar { width: 90px; height: 90px; }
+}

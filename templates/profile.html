@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+<div class="container mt-5">
+  <div class="card mx-auto shadow-lg" style="width: 22rem; border-radius: 15px;">
+    <!-- Profile Image -->
+    <img src="{% static 'avatar.jpeg' %}" class="card-img-top rounded-circle p-3" alt="Profile Image">
+
+    <!-- Profile Details -->
+    <div class="card-body text-center">
+      <h3 class="card-title mb-0">{{ person.name }}</h3>
+<div class="text-muted small mb-2">{{ person.title }} — {{ person.company }}</div>
+
+
+<p class="card-text">{{ person.bio }}</p>
+
+
+<ul class="list-unstyled mb-3">
+<li><strong>Email:</strong> <a href="mailto:{{ person.email }}">{{ person.email }}</a></li>
+<li><strong>Phone:</strong> {{ person.phone }}</li>
+<li><strong>Website:</strong> <a href="{{ person.website }}" target="_blank">{{ person.website }}</a></li>
+<li><strong>Location:</strong> {{ person.location }}</li>
+</ul>
+
+      <!-- Contact Button -->
+      <a href="mailto:{{ email }}" class="btn btn-primary btn-sm">Contact</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
